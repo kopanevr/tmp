@@ -15,7 +15,7 @@
 
 //
 
-/// @brief 
+/// @brief
 struct TensorData {
   std::string name;
   DataType type;
@@ -23,15 +23,15 @@ struct TensorData {
   std::vector<uint8_t> raw_Buffer;
 };
 
-/// @brief 
+/// @brief
 struct InferenceRequest {
   std::string model_name;
   std::string model_version;
   std::vector<TensorData> inputs;
-  std::vector<std::string> requested_outputs; 
+  std::vector<std::string> requested_outputs;
 };
 
-/// @brief 
+/// @brief
 struct InferenceResponse {
   std::vector<TensorData> outputs;
 };
