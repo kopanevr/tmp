@@ -10,9 +10,14 @@
 
 //
 
+namespace inference {
+class ModelInferRequest;
+class ModelInferResponse;
+} // namespace inference
+
 class ITensorCodec {
 public:
   virtual ~ITensorCodec() = default;
-  virtual void encodeRequest(const InferenceRequest &src, inference:: &dst) = 0;
-  virtual InferenceResponse decodeResponse(const &src) = 0;
+  virtual void encodeRequest(const InferenceRequest &src, inference::ModelInferRequest &dst) = 0;
+  virtual InferenceResponse decodeResponse(const inference::ModelInferResponse &src) = 0;
 };

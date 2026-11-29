@@ -17,5 +17,6 @@ public:
   }
 
 private:
+  std::unique_ptr<inference::GRPCInferenceService::Stub> stub_;
   std::shared_ptr<ITensorCodec> code_;
 };

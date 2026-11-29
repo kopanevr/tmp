@@ -10,4 +10,4 @@ add_library(triton_infrastructure_grpc STATIC
 target_include_directories(triton_infrastructure_grpc PUBLIC include)
 target_link_libraries(triton_infrastructure_grpc
     PUBLIC triton_domain
-    PRIVATE gRPC::)
+    PRIVATE gRPC::grpc++)
