@@ -1,7 +1,9 @@
 add_library(triton_domain STATIC src/domain/tensor_data.cpp)
 target_include_directories(triton_domain PUBLIC include)
 
-# add_library(triton_application STATIC )
+add_library(triton_application STATIC src/application/model_service.cpp)
+target_include_directories(triton_application PUBLIC include)
+target_link_libraries(triton_application PUBLIC triton_domain)
 
 add_library(triton_infrastructure_grpc STATIC
     src/infrastructure/grpc/grpc_client.cpp
