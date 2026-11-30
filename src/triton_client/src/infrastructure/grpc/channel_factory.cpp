@@ -1,4 +1,4 @@
-#include "channel_factrory.hpp"
+#include "channel_factory.hpp"
 
 //
 

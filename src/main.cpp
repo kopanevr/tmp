@@ -3,6 +3,6 @@
 //
 
 int main(int argc, char **argv) {
-  App app();
+  App app;
   return app.exec();
 }

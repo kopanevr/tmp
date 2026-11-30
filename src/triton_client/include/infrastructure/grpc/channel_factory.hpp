@@ -17,7 +17,7 @@ struct ChannelConfig {
 };
 
 /// @brief
-class    {
+class ChannelFactory {
 public:
   static std::shared_ptr<grpc::Channel> create(const ChannelConfig &config = {});
 
