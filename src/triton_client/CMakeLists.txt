@@ -17,6 +17,7 @@ target_link_libraries(triton_application PUBLIC triton_domain)
 
 #
 add_library(triton_infrastructure_grpc STATIC
+    src/infrastructure/grpc/channel_factory.cpp
     src/infrastructure/grpc/triton_grpc_client.cpp
     src/infrastructure/grpc/triton_grpc_codec.cpp
 )
